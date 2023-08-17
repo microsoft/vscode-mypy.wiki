@@ -29,6 +29,18 @@ Settings needed for this project are defined in `package.json`. These settings a
 
 To test the linter server, we have a custom LSP client. See `src/test/python_tests/test_linting.py` for examples on how to write tests for this project.
 
+## Debugging
+
+This repo has a few pre-defined configurations that you can use to debug the extension, or the tests. You can select these from the debug view:
+1. `Debug Extension and Python`: This configuration allows you to debug both the Type Script and the Python code. This is useful if you have made changes to TypeScript side and want to track the flow of content from TS side to python.
+2. `Debug Extension Only`: this configuration allows you to debug just the TypeScript part of the extension.
+3. `Python Attach`: This configuration is useful to debug python server that is already running.
+4. `TS Unit Test`: This configuration allows you to debug TypeScript unit tests.
+
+## Debugging Python Tests
+
+You can debug the server using the `Debug Test` button in the test explorer. The test framework here allows you to control the server using a python-based client. The client allows you to behave like an IDE programmatically and allows you to launch and configure the server as needed for your tests. This is pre-configured to allow you to step into the packages needed to fix issues with the server and inspect values inside the tools that you are using.
+
 # Creating Pull Request
 
 Run the following commands from the terminal and address any reported issues:
